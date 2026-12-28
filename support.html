@@ -8,7 +8,7 @@
       body {
         max-width: 640px;
         margin: 0 auto;
-        padding: 48px 20px 80px;
+        padding: 20px 20px 80px;
         background: #0e1c29;
         color: #fff7ec;
         font:
@@ -18,10 +18,11 @@
       h1 {
         font-size: 34px;
         line-height: 1.15;
-        margin: 0 0 8px;
+        margin: 28px 0 8px;
       }
       h2 {
         font-size: 20px;
+        line-height: 1.3;
         margin: 32px 0 4px;
       }
       p {
@@ -33,40 +34,97 @@
       .date {
         color: #b9b8b4;
       }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 20px;
+      }
+      nav a,
+      nav span {
+        padding: 10px 0;
+      }
+      nav [aria-current] {
+        color: #fff7ec;
+        font-weight: 700;
+      }
+      footer {
+        margin-top: 36px;
+        border-top: 1px solid #fff7ec33;
+      }
     </style>
   </head>
   <body>
+    <nav>
+      <span aria-current="page">English</span>
+      <a href="sv/support.html" lang="sv" hreflang="sv">Svenska</a>
+      <a href="es/support.html" lang="es" hreflang="es">Español</a>
+    </nav>
     <h1>Help with Ludde Hoops</h1>
     <h2>How do I shoot?</h2>
     <p>
       Swipe up from the ball towards the hoop. The speed of your swipe sets the power and its
       direction sets the aim.
     </p>
-    <h2>How do I open more cities?</h2>
-    <p>Every basket counts, also in the daily challenge. The city menu shows how many are left.</p>
-    <h2>I hear nothing</h2>
+    <h2>How do I score more?</h2>
     <p>
-      Turn up the volume while the game is open, and check that Sound is on in Settings, at the top
-      right of the start page.
+      A basket gives 2 points, and one that goes in without touching anything gives 3. Score several
+      in a row and each basket is worth more.
+    </p>
+    <h2>What are the chances?</h2>
+    <p>
+      You have three, and a miss costs one. At 25, 75 and 150 points Ludde throws you an extra one.
+      If you have not lost any, he keeps it for your next miss.
+    </p>
+    <h2>How do I open more cities?</h2>
+    <p>
+      Every basket counts, also in the daily challenge. The city menu shows how many are left.
+      Baskets also open new balls.
     </p>
     <h2>What is the daily challenge?</h2>
     <p>
-      A new challenge every day, the same for everyone. You have three tries to set your best score.
-      Tap Daily on the start page to play it.
+      A new challenge every day, the same for everyone. You have three tries to reach its goal. Tap
+      <strong>Daily</strong> on the start page to play it. If you miss a day you lose nothing.
     </p>
-    <h2>How do I challenge a friend?</h2>
-    <p>Finish a run, then tap Challenge a friend and choose who gets the picture of your score.</p>
-    <h2>I missed a day of the challenge</h2>
-    <p>That costs you nothing. There is a new one tomorrow.</p>
+    <p>
+      Reach the goal and you earn a golden paw. Golden paws earn Ludde something to wear or play
+      with. To dress him, open <strong>Settings</strong>, <strong>About Ludde</strong>,
+      <strong>Dress Ludde</strong>.
+    </p>
+    <h2>Can the game remind me?</h2>
+    <p>
+      Yes, if you want it to. Turn on <strong>Daily reminder</strong> in
+      <strong>Settings</strong> and your phone tells you about the challenge at five in the
+      afternoon, but not on a day you have already played. If you stop playing, the reminders stop
+      after a week.
+    </p>
+    <p>
+      If it does not turn on, allow notifications for Ludde Hoops in the settings of your iPhone.
+    </p>
+    <h2>How do I change the language?</h2>
+    <p>
+      Open <strong>Settings</strong> and tap <strong>Language</strong>. The game speaks English,
+      Swedish and Spanish.
+    </p>
+    <h2>I hear nothing</h2>
+    <p>
+      Check that your phone is not in silent mode, turn up the volume while the game is open, and
+      see that <strong>Sound</strong> is on in <strong>Settings</strong>. If it is still quiet, turn
+      <strong>Sound</strong> off and on again, or close the game and open it again.
+    </p>
+    <h2>How do I dare a friend?</h2>
+    <p>
+      Finish a round, tap <strong>Dare a friend</strong> and choose who gets the picture of your
+      score.
+    </p>
     <h2>Can I move my scores to a new phone?</h2>
     <p>
       They are saved on your device only. They come along if you set up the new phone from a backup
       of the old one.
     </p>
     <h2>Contact</h2>
-    <p>
-      Write to <a href="mailto:playluddegames@gmail.com">playluddegames@gmail.com</a>.
-      <a href="privacy.html">Privacy</a>
-    </p>
+    <p>Write to <a href="mailto:playluddegames@gmail.com">playluddegames@gmail.com</a>.</p>
+    <footer>
+      <nav><a href="index.html">Ludde Hoops</a> <a href="privacy.html">Privacy</a></nav>
+    </footer>
   </body>
 </html>

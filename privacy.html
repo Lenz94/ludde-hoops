@@ -8,7 +8,7 @@
       body {
         max-width: 640px;
         margin: 0 auto;
-        padding: 48px 20px 80px;
+        padding: 20px 20px 80px;
         background: #0e1c29;
         color: #fff7ec;
         font:
@@ -18,10 +18,11 @@
       h1 {
         font-size: 34px;
         line-height: 1.15;
-        margin: 0 0 8px;
+        margin: 28px 0 8px;
       }
       h2 {
         font-size: 20px;
+        line-height: 1.3;
         margin: 32px 0 4px;
       }
       p {
@@ -33,35 +34,76 @@
       .date {
         color: #b9b8b4;
       }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 20px;
+      }
+      nav a,
+      nav span {
+        padding: 10px 0;
+      }
+      nav [aria-current] {
+        color: #fff7ec;
+        font-weight: 700;
+      }
+      footer {
+        margin-top: 36px;
+        border-top: 1px solid #fff7ec33;
+      }
     </style>
   </head>
   <body>
+    <nav>
+      <span aria-current="page">English</span>
+      <a href="sv/privacy.html" lang="sv" hreflang="sv">Svenska</a>
+      <a href="es/privacy.html" lang="es" hreflang="es">Español</a>
+    </nav>
     <h1>Privacy</h1>
     <p class="date">Ludde Hoops, December 2026</p>
-    <p>Ludde Hoops does not collect any data about you.</p>
+    <p>Ludde Hoops does not collect any data about you. That goes for players of every age.</p>
     <h2>What stays on your device</h2>
     <p>
-      Your scores, stamps, settings and the days you have played are saved on your iPhone or iPad.
-      They are never sent to us. If you back up your device, Apple may include them in your backup.
+      Your scores, stamps, golden paws, settings and the days you have played are saved on your
+      iPhone or iPad. They are never sent to us. If you back up your device, Apple may include them
+      in your backup.
     </p>
     <h2>What the game does not do</h2>
     <p>
       It has no account of its own, no ads, no tracking and no analytics. Apart from Game Center,
       below, it does not use the internet.
     </p>
+    <h2>The daily reminder</h2>
+    <p>
+      It is off until you turn it on, and your device asks for permission first. Your device makes
+      the reminders itself. Nothing is sent to us or anyone else. You can turn it off in the game or
+      in the settings of your device.
+    </p>
     <h2>Leaderboards</h2>
     <p>
       If you are signed in to Apple's Game Center, the game sends your best scores to it for the
       leaderboards. Other players can see them with your Game Center name. Apple runs Game Center
       and handles that information under its own privacy policy. We do not get or keep a copy. You
-      can sign out of Game Center in your device's settings; the game works the same without it.
+      can sign out of Game Center in the settings of your device. The game works the same without
+      it.
     </p>
     <h2>Pictures you share</h2>
     <p>
-      When you challenge a friend, the game makes a picture of your score and a short message with
-      your score and the city. They go only where you choose to send them. If you save the picture,
-      your device asks for permission to add it to your photos. The game cannot see the photos you
+      When you dare a friend, the game makes a picture of your score and a short message with your
+      score and the city. They go only where you choose to send them. If you save the picture, your
+      device asks for permission to add it to your photos. The game cannot see the photos you
       already have.
+    </p>
+    <h2>Reports from Apple</h2>
+    <p>
+      If you have allowed your device to share information with app developers, Apple may show us
+      crash reports and numbers about how the app is used. They do not tell us who you are.
+    </p>
+    <p>
+      If you test the game through TestFlight, Apple also shows us which version and device you use,
+      how often you open the game, its crashes and any feedback you send. If you were invited by
+      email, or give your address with your feedback, we can see that too. We use this only to
+      improve the game.
     </p>
     <h2>Deleting your data</h2>
     <p>
@@ -71,7 +113,10 @@
     <h2>Questions</h2>
     <p>
       Write to <a href="mailto:playluddegames@gmail.com">playluddegames@gmail.com</a>. If you do, we
-      use your address only to answer you.
+      use your address only to answer you, and we delete your message if you ask us to.
     </p>
+    <footer>
+      <nav><a href="index.html">Ludde Hoops</a> <a href="support.html">Help</a></nav>
+    </footer>
   </body>
 </html>
